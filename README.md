@@ -2,7 +2,7 @@
 
 Terraform module aligned with HashiCorp Validated Designs (HVD) to deploy Consul Enterprise on Amazon Web Services (AWS) using EC2 instances. It provides options for defining the size of the cluster and options to use redundancy zones.
 
-![Consul architecture](https://developer.hashicorp.com/.extracted/hvd/img/consul/solution-design-guides/consul-enterprise/consul-aws-arch-vms.png)
+![Consul architecture](./docs/images/consul-aws-arch-vms.png)
 
 ## Prerequisites
 
@@ -29,7 +29,7 @@ The `examples/amazonlinux-internal-nlb-development` folder uses public subnets a
 
 Configure the prerequisites listed above, then follow these steps.
 
-In the [`examples/`](https://github.com/hashicorp/terraform-aws-consul-enterprise-hvd/blob/0.2.0/examples/) directory you'll find subdirectories with ready-made Terraform configurations for deploying this module. Select the example that matches your use case and copy its contents into a new working directory.
+In the [`examples/`](examples/) directory you'll find subdirectories with ready-made Terraform configurations for deploying this module. Select the example that matches your use case and copy its contents into a new working directory.
 
 > **Example structure for managing multiple Consul deployments:**
 >
@@ -56,7 +56,7 @@ In the [`examples/`](https://github.com/hashicorp/terraform-aws-consul-enterpris
 
 ## Docs
 
-Additional documentation for customization and usage can be found in the [docs](https://github.com/hashicorp/terraform-aws-consul-enterprise-hvd/blob/0.2.0/docs/) folder.
+Additional documentation for customization and usage can be found in the [docs](docs/) folder.
 
 ## Module support
 
